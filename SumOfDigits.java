@@ -1,31 +1,16 @@
-
 import java.util.Scanner;
-
-public class SumOfDigits {
-
-    static int sum(int n) {
-        int sum = 0;
-
-        while (n > 0) {
-            int digit = n % 10;
-            sum = sum + digit;
-            n = n / 10;
+class SumOfDigits{
+    static int SumOfDigits(int n) {
+        if(n==0){
+            return 0;
+        }else{
+            return (n%10)+SumOfDigits(n/10);
         }
-
-        return sum;
     }
-
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
         System.out.print("Enter a number: ");
-        int n = sc.nextInt();
-
-        int result = sum(n);
-
-        System.out.println("Sum of digits = " + result);
-
-        sc.close();
+        int num=sc.nextInt();
+        System.out.print("Sum of digits is: "+SumOfDigits(num));
     }
 }
