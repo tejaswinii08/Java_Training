@@ -14,7 +14,6 @@ public class student {
         s1.mark=98.76;
         s1.StudentDetails();
     }
-
     void display() {
         throw new UnsupportedOperationException("Not supported yet.");
     }
